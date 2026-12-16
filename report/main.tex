@@ -1,0 +1,127 @@
+
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[french]{babel}
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{graphicx,amsmath,float}
+\usepackage[hidelinks]{hyperref}
+\graphicspath{{../evidences/}{./}}
+\renewcommand{\labelenumi}{\arabic{enumi}.}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+
+\title{\normalfont The Fifth Protocol\\Rapport d'investigation}
+\author{\normalfont Chedy Tayari}
+\date{Décembre 2026}
+
+\begin{document}
+\maketitle
+
+\begin{center}
+\IfFileExists{photo.jpg}{\includegraphics[width=4.9cm]{photo.jpg}}{
+\fbox{\parbox[c][3.8cm][c]{3.2cm}{\centering Emplacement\\pour ma photo}}
+}
+\end{center}
+
+\section*{1. Introduction}
+Le 15 décembre 2026, une alerte de sécurité a eu lieu à la Research Facility 17. Quatre invités étaient présents dans le bâtiment. Le but de cette enquête est de trouver lequel d'entre eux pourrait ne pas être humain.
+
+Pour cela, j'ai lu les profils des invités, le rapport médical, le journal de sécurité et les archives. J'ai ensuite comparé les informations pour arriver à une conclusion.
+
+\newpage
+\section*{2. Les invités}
+Les dossiers présentent quatre personnes.
+
+\begin{enumerate}
+\item Daniel Mercer a 29 ans. Il est ingénieur mécanique britannique. Il est arrivé à 00 h 48 pour une consultation technique. Il semblait stressé pendant les questions.
+\item Elena Moretti a 32 ans. Elle est chercheuse médicale italienne. Elle est arrivée à 00 h 53 pour une réunion de recherche. Elle était émue pendant l'interrogatoire.
+\item Adrian Cole a 27 ans. Il est analyste de données canadien. Il est arrivé à 01 h 06 pour un audit des systèmes. Il est resté très calme et une partie de son parcours professionnel n'a pas été vérifiée.
+\item Claire Bennett a 41 ans. Elle est consultante juridique française. Elle est arrivée à 01 h 14 pour examiner un contrat. Elle a coopéré avec les agents de sécurité.
+\end{enumerate}
+
+Les quatre photographies sont présentées ci-dessous.
+
+\begin{center}
+\begin{minipage}{0.43\textwidth}\centering
+\includegraphics[width=\linewidth]{guest_2.png}\\
+1. Daniel Mercer
+\end{minipage}\hfill
+\begin{minipage}{0.43\textwidth}\centering
+\includegraphics[width=\linewidth]{guest_1.png}\\
+2. Elena Moretti
+\end{minipage}
+
+\medskip
+\begin{minipage}{0.43\textwidth}\centering
+\includegraphics[width=\linewidth]{guest_3.png}\\
+3. Adrian Cole
+\end{minipage}\hfill
+\begin{minipage}{0.43\textwidth}\centering
+\includegraphics[width=\linewidth]{guest_4.png}\\
+4. Claire Bennett
+\end{minipage}
+\end{center}
+
+\section*{3. Le rapport médical}
+Les quatre invités ont passé un examen dans les mêmes conditions. J'ai comparé leur température, leur pouls et leur taux d'oxygène.
+
+L'indice de déviation biologique est calculé avec la formule suivante.
+
+\[
+B = 10\,|T-37| + |P-80|
+\]
+
+Dans cette formule, $T$ représente la température et $P$ le pouls au repos.
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabular}{lcccc}
+\hline
+Invité & Température & Pouls & Oxygène & Indice $B$\\
+ & (°C) & (bpm) & (\%) & \\
+\hline
+Daniel Mercer & 36,8 & 82 & 98 & 4\\
+Elena Moretti & 37,1 & 91 & 97 & 12\\
+Adrian Cole & 35,6 & 48 & 100 & 46\\
+Claire Bennett & 36,7 & 76 & 99 & 7\\
+\hline
+\end{tabular}
+\end{table}
+
+J'ai calculé l'indice pour chaque invité.
+
+\begin{enumerate}
+\item Daniel Mercer. $B=10|36{,}8-37|+|82-80|=4$.
+\item Elena Moretti. $B=10|37{,}1-37|+|91-80|=12$.
+\item Adrian Cole. $B=10|35{,}6-37|+|48-80|=46$.
+\item Claire Bennett. $B=10|36{,}7-37|+|76-80|=7$.
+\end{enumerate}
+
+Adrian Cole a l'indice le plus élevé. Sa température et son pouls sont aussi plus bas que les valeurs habituelles indiquées dans le rapport. Cela attire l'attention, les résultats d'Adrian sont différents de ceux des trois autres invités.
+
+\newpage
+\section*{4. Le journal de sécurité}
+Le journal de sécurité contient plusieurs événements liés à l'invité 3.
+
+\begin{enumerate}
+\item À 01 h 51, Adrian Cole a essayé d'entrer dans le secteur D, mais l'accès a été refusé.
+\item Il a fait une deuxième tentative à 01 h 52.
+\item La vérification biométrique a échoué à 01 h 54.
+\item Une demande de déverrouillage manuel a été enregistrée à 01 h 55.
+\item La caméra du secteur D a été interrompue à 01 h 57.
+\item À 02 h 01, son badge a été détecté près de la sortie du secteur D.
+\end{enumerate}
+
+Le journal indique qu'un échec biométrique peut être causé par un problème du scanner ou par des caractéristiques biologiques non reconnues. Il ne donne donc pas une réponse certaine. Cependant, les tentatives répétées et l'interruption de la caméra rendent la situation d'Adrian suspecte.
+
+\section*{5. Les informations des archives}
+J'ai aussi consulté le journal des archives. La ligne 11 indique que le badge de l'invité 3 a été détecté près du secteur D. Cette information correspond au journal de sécurité et confirme qu'Adrian se trouvait dans cette zone. Les archives montrent également que certaines données ont été perdues pendant la récupération.
+
+\section*{6. Conclusion}
+Après avoir comparé les documents, je pense qu'Adrian Cole est la personne qui pourrait ne pas être humaine.
+
+Trois éléments me conduisent à cette conclusion. Son indice médical est de 46, alors que les autres indices sont beaucoup plus faibles. Sa vérification biométrique a échoué après deux tentatives d'accès au secteur D. Enfin, son badge a été détecté près de cette zone et la caméra a été interrompue peu après.
+
+\end{document}
